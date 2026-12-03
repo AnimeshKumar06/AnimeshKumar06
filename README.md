@@ -72,5 +72,9 @@ I am an **AI Engineer** specializing in **production AI systems, GPU inference o
 ## Education & Achievements
 
 - 🎓 **B.Tech in Electronics and Communication Engineering** — MIT World Peace University, Pune (`2021 – 2025`, GPA: **9.47 / 10**, Top 5% of cohort)
-- 💻 **500+ LeetCode problems** solved with an **80% acceptance rate** across Data Structures & Algorithms
+- 💻 **500+ LeetCode problems** solved (`80%` acceptance rate) · Contest Rating **1,603** (Peak **1,637**, **Top 24.19%**)
+- 🔥 **9 LeetCode Daily Problem-Solving Badges** — maintained **100-Day** and **50-Day** streaks (**148-day** all-time max streak)
+
+[![LeetCode Badges](./leetcode-badges.png)](https://leetcode.com/u/Animesh-Kumar/)
+
 - ⭐ **5-Star C++ Badge** on HackerRank (`100+` advanced DSA challenges)
