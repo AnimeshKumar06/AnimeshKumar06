@@ -58,10 +58,10 @@ I am an **AI Engineer** specializing in **production AI systems, GPU inference o
 - Built an integrated healthcare platform with clinical summaries, voice prescriptions, and Gemini-powered medical assistants (**Node.js, FastAPI, PostgreSQL**), plus automated CI/CD deployments (**Docker, Nginx, PM2**).
 
 #### 2. AI-Powered Agentic ICD Medical Coding System
-> Multi-agent clinical coding pipeline for hospital document extraction and ICD-10-CM mapping (`Python · LangGraph · LLMs · NLP · RAG · Hybrid Search · Vector Database · FastAPI · ICD-10-CM`)
-- Designed and developed an agentic AI-powered medical coding pipeline to extract clinical conditions from hospital documents and map them to relevant **ICD-10-CM** codes.
-- Built specialized agents for coding decisions, independent validation, error analysis, and autonomous recovery—enabling evidence-backed primary and secondary diagnosis classification, traceable reasoning, and structured JSON output.
-- Architected a modular Python system integrating document ingestion, hybrid retrieval, clinical reasoning, agent orchestration, validation, database management, and UI layers.
+> 10-node LangGraph clinical coding pipeline & Hybrid RAG over 83,000+ medical codes (`Python · LangGraph · Hybrid RAG · FAISS · BM25 · FastAPI · Ollama · RapidOCR · SQLite · ICD-10-CM · CPT`)
+- Architected a **10-node LangGraph agentic AI workflow** in Python to extract clinical diagnoses from hospital documents, perform independent validation and error recovery, and map conditions to **ICD-10-CM**, **ICD-O**, and **CPT** codes.
+- Engineered a **Hybrid RAG pipeline** combining **FAISS** vector search, **BM25** lexical retrieval, and **Reciprocal Rank Fusion (RRF)** across **83,000+ medical codes** with deterministic rule validation to prevent incorrect code assignments.
+- Built an offline **FastAPI** medical coding system integrating local LLMs (**Ollama**), **PyMuPDF**, **RapidOCR**, and **SQLite** to support concurrent PDF processing and traceable JSON outputs.
 
 ### **Software Engineer Intern** — *Visteon* (`Jan 2025 – Jun 2025`, Pune)
 - Fine-tuned **ByT5-small** and integrated it into a **C++ ONNX Runtime** inference engine, cutting multilingual G2P latency by **87.5%** (`>1,200 ms → <150 ms`).
@@ -72,5 +72,9 @@ I am an **AI Engineer** specializing in **production AI systems, GPU inference o
 ## Education & Achievements
 
 - 🎓 **B.Tech in Electronics and Communication Engineering** — MIT World Peace University, Pune (`2021 – 2025`, GPA: **9.47 / 10**, Top 5% of cohort)
-- 💻 **500+ LeetCode problems** solved with an **80% acceptance rate** across Data Structures & Algorithms
+- 💻 **500+ LeetCode problems** solved (`80%` acceptance rate) · Contest Rating **1,603** (Peak **1,637**, **Top 24.19%**)
+- 🔥 **9 LeetCode Daily Problem-Solving Badges** — **100-Day** and **50-Day** streaks (**148-day** all-time max streak)
+
+
+
 - ⭐ **5-Star C++ Badge** on HackerRank (`100+` advanced DSA challenges)
